@@ -32,7 +32,7 @@ A modern media sample site built with Next.js and [Kuroco](https://kuroco.app/) 
 ## 🛠 Tech Stack
 
 - **Runtime**: Node.js 24.x or later
-- **Frontend**: Next.js 15.5.28, React 19.2.1
+- **Frontend**: Next.js 15.5.31, React 19.2.1
 - **Styling**: Tailwind CSS 3.4.17, Sass 1.69.5
 - **Backend**: Kuroco CMS (Headless CMS)
 - **Deployment**: Any hosting service
